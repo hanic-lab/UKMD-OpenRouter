@@ -1,0 +1,10 @@
+{
+  "name": "ukmd-simulator-openrouter",
+  "version": "0.1.0",
+  "description": "Notaufnahme-Simulator (Top-Down, Canvas 2D, NEWS2, Manchester-Triage)",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/sim.test.js"
+  }
+}
