@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "start": "node server.js",
-    "test": "node --test test/sim.test.js"
+    "test": "node --test test/sim.test.js",
+    "build": "node -e \"const fs=require('fs'),cp=require('child_process');for(const f of [...fs.readdirSync('src').map(x=>'src/'+x),'server.js']){cp.execFileSync('node',['--check',f],{stdio:'inherit'})}console.log('build ok: kein Bundling noetig, alle Module syntaktisch geprueft')\""
   }
 }

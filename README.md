@@ -6,7 +6,7 @@ Browser-Simulation einer Notaufnahme. Keine Abhängigkeiten, kein Build-Schritt.
 npm start        # http://localhost:8080  (PORT=... möglich)
 npm test         # NEWS2, Layout-Kapazitäten, Simulations-Invarianten
 ```
-Hinweis: Node-ESM-Tests laufen nicht, wenn der Projektpfad `\` enthält (wie der aktuelle WSL-Workspace-Pfad). Dann das Projekt in einen normalen Pfad kopieren.
+`npm run build` prüft nur die Syntax aller Module (kein Bundling nötig).
 
 ## Architektur
 - `src/sim.js` – Simulationskern (UI-frei, seedbar, Zeit in Sim-Minuten): Generator, Pfade, Ressourcen, Re-Triage
